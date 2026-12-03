@@ -223,6 +223,8 @@ Note- Follow along written tutorials with hands-on implementation of code
 
 <https://www.kaggle.com/learn>
 
+- [BotsTest](https://botstest.com/) – [Robot imitation-learning project guide](https://botstest.com/roadmaps/research/imitation-learning-data-policy/) for checking demonstration data and evaluating a trained policy.
+
 
 
 
